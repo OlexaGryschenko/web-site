@@ -1,0 +1,18 @@
+body{
+    font-family:Arial, sans-serif ;
+    font-size: 18px;
+    line-height: 28px;
+}
+h1{
+    color: blue;
+
+}
+
+h2{
+    background-color: blue;
+    color: white;
+    padding: 4px  8px;
+}
+p span{
+    font-size: 36px;
+}
